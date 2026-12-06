@@ -1,0 +1,27 @@
+{
+  "name": "budget-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ayman's personal budget app: envelopes, bills and installments, projects. A separate app from the LMS (plan: Owner_dashboard_and_budget_app_plan.md, sections 5, 6 and 3k).",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "vite build client",
+    "dev:client": "vite client",
+    "demo": "node scripts/demo.js",
+    "test": "node --test --test-force-exit \"server/test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "express": "^5.3.0",
+    "mongoose": "^8.24.12",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "10.4.3"
+  }
+}
